@@ -1,20 +1,20 @@
 {
-  "name": "gitvaultscanner",
-  "package": "gitvaultscanner",
-  "version": "1.0.0",
-  "title": "مكتبة gitvaultscanner — مكتبة gitvaultscanner للغة APL للغة APL",
-  "description": "مكتبة gitvaultscanner للغة APL. كلمات عربية للغة APL تلف حزمة gitvaultscanner.",
-  "entry": "gitvaultscanner_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "gitvaultscanner"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "gitvaultscanner"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-gitvaultscanner"
+ "name": "gitvaultscanner",
+ "package": "gitvaultscanner",
+ "version": "1.0.0",
+ "title": "مكتبة gitvaultscanner للغة APL",
+ "description": "مكتبة gitvaultscanner للغة APL. كلمات عربية للغة APL تلف حزمة gitvaultscanner.",
+ "entry": "gitvaultscanner_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "gitvaultscanner"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "gitvaultscanner"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-gitvaultscanner"
 }

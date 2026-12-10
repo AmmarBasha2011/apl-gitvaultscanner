@@ -3,7 +3,7 @@
  "package": "gitvaultscanner",
  "version": "1.0.0",
  "title": "مكتبة gitvaultscanner للغة APL",
- "description": "مكتبة gitvaultscanner للغة APL. كلمات عربية للغة APL تلف حزمة gitvaultscanner.",
+ "description": "فحص المستودعات والمجلدات بحثًا عن أسرار مسرّبة بأسماء عربية: جمع الملفات وعرض النتائج.",
  "entry": "gitvaultscanner_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
